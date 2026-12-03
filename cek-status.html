@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cek Status Pendaftaran | Bagian Kesra Paser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wadah">
+      <span>Jl. RM. Noto Sunardi No. 01, Tana Paser</span>
+      <span>Telepon (0543) 21073 &nbsp;|&nbsp; kesrapaser@kesra.paserkab.go.id</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wadah">
+      <a class="brand" href="index.html" aria-label="Beranda Bagian Kesra">
+        <div class="logo">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v13c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v13"/></svg>
+        </div>
+        <div class="brand-teks"><strong>Bagian Kesra</strong><span>Sekretariat Daerah Kabupaten Paser</span></div>
+      </a>
+      <nav class="nav" aria-label="Menu utama">
+        <a href="index.html">Home</a>
+        <a href="#">Profil</a>
+        <a href="#">Berita</a>
+        <a class="aktif" href="beasiswa.html">Beasiswa</a>
+        <a href="#">Asrama</a>
+        <a href="#">FAQ</a>
+      </nav>
+      <a class="btn btn-emas" href="pendaftaran.html">Daftar Beasiswa</a>
+    </div>
+  </header>
+
+  <section class="pita">
+    <div class="wadah">
+      <div class="remah"><a href="index.html">Home</a> &gt; <a href="beasiswa.html">Beasiswa</a> &gt; <strong>Cek Status</strong></div>
+      <h1>Cek Status Pendaftaran</h1>
+      <p>Masukkan nomor pendaftaran untuk melihat perkembangan proses seleksi.</p>
+    </div>
+  </section>
+
+  <main class="wadah" style="padding-top:40px;display:flex;flex-direction:column;gap:28px">
+
+    <form id="form-cari" class="kartu cari" novalidate>
+      <label for="cari">Nomor pendaftaran</label>
+      <div class="cari-baris">
+        <div class="cari-kolom">
+          <input class="input" id="cari" type="text" placeholder="Contoh: BSP-2026-0001" autocomplete="off">
+          <div class="pesan-galat" id="err-cari" role="alert"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></svg><span id="teks-galat"></span></div>
+        </div>
+        <button class="btn btn-hijau" type="submit">Cek Status</button>
+      </div>
+      <div class="contoh">Untuk simulasi, gunakan nomor contoh: <button class="btn btn-garis" type="button" id="btn-contoh">Isi BSP-2026-0001</button></div>
+    </form>
+
+    <section id="hasil" class="kartu hasil hidden" role="status">
+      <div class="hasil-atas">
+        <div>
+          <small>NAMA PENDAFTAR (DATA CONTOH)</small>
+          <h2>Contoh Pendaftar</h2>
+          <p>BSP-2026-0001 &middot; Stimulan Prestasi</p>
+        </div>
+        <div class="lencana">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B2A22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Verifikasi berkas
+        </div>
+      </div>
+
+      <div class="garis-waktu">
+        <div class="langkah">
+          <div class="titik selesai"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+          <b>Pendaftaran terkirim</b><small>Selesai</small>
+        </div>
+        <div class="langkah">
+          <div class="titik proses">2</div>
+          <b>Verifikasi berkas</b><small>Sedang diproses</small>
+        </div>
+        <div class="langkah tunggu">
+          <div class="titik">3</div>
+          <b>Seleksi</b><small>Menunggu</small>
+        </div>
+        <div class="langkah tunggu">
+          <div class="titik">4</div>
+          <b>Pengumuman hasil</b><small>Menunggu</small>
+        </div>
+      </div>
+
+      <div class="catatan-kotak">Catatan: berkas Anda sedang diperiksa oleh panitia. Pantau halaman ini secara berkala atau hubungi 0821-5414-6662 (Beasiswa/Stimulan).</div>
+    </section>
+
+    <div class="aksi-bawah">
+      <a class="btn btn-garis" href="beasiswa.html">Kembali ke Informasi Beasiswa</a>
+      <a class="btn btn-garis" href="index.html">Kembali ke Beranda</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah">
+      <h2>Kontak Bagian Kesra</h2>
+      <div class="kontak">
+        <div><b>ALAMAT</b><span>Jl. RM. Noto Sunardi No. 01, Tana Paser, Kabupaten Paser, Kalimantan Timur 76211</span></div>
+        <div><b>TELEPON</b><span>(0543) 21073</span><span>0821-5414-6662 (Beasiswa/Stimulan)</span></div>
+        <div><b>EMAIL</b><span>kesrapaser@kesra.paserkab.go.id</span></div>
+      </div>
+      <div class="hak">Bagian Kesra Setda Kab. Paser. Prototipe desain untuk keperluan tugas.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
