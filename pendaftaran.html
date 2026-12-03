@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulir Pendaftaran | Bagian Kesra Paser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wadah">
+      <span>Jl. RM. Noto Sunardi No. 01, Tana Paser</span>
+      <span>Telepon (0543) 21073 &nbsp;|&nbsp; kesrapaser@kesra.paserkab.go.id</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wadah">
+      <a class="brand" href="index.html" aria-label="Beranda Bagian Kesra">
+        <div class="logo">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v13c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v13"/></svg>
+        </div>
+        <div class="brand-teks"><strong>Bagian Kesra</strong><span>Sekretariat Daerah Kabupaten Paser</span></div>
+      </a>
+      <nav class="nav" aria-label="Menu utama">
+        <a href="index.html">Home</a>
+        <a href="#">Profil</a>
+        <a href="#">Berita</a>
+        <a class="aktif" href="beasiswa.html">Beasiswa</a>
+        <a href="#">Asrama</a>
+        <a href="#">FAQ</a>
+      </nav>
+      <a class="btn btn-emas" href="pendaftaran.html">Daftar Beasiswa</a>
+    </div>
+  </header>
+
+  <section class="pita">
+    <div class="wadah">
+      <div class="remah"><a href="index.html">Home</a> &gt; <a href="beasiswa.html">Beasiswa</a> &gt; <strong>Pendaftaran</strong></div>
+      <h1>Formulir Pendaftaran Beasiswa</h1>
+      <p>Isi data dengan benar dan lengkapi berkas yang diminta. Kolom bertanda * wajib diisi.</p>
+      <div class="tahap">
+        <a href="#datadiri"><i>1</i>Data diri</a>
+        <a href="#akademik"><i>2</i>Data akademik</a>
+        <a href="#berkas"><i>3</i>Berkas</a>
+        <a href="#kirim"><i>4</i>Kirim</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wadah halaman">
+    <main class="utama" style="flex-basis:560px">
+
+      <!-- PANEL SUKSES -->
+      <section id="panel-sukses" class="kartu sukses hidden" role="status">
+        <div class="lingkar">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>
+        </div>
+        <h2>Pendaftaran berhasil dikirim</h2>
+        <p>Simpan nomor pendaftaran berikut untuk memantau status seleksi.</p>
+        <div class="nomor"><small>NOMOR PENDAFTARAN (CONTOH SIMULASI)</small><b>BSP-2026-0001</b></div>
+        <div class="aksi" style="justify-content:center;margin-top:8px">
+          <a class="btn btn-hijau" href="cek-status.html">Cek Status</a>
+          <a class="btn btn-garis" href="index.html">Kembali ke Beranda</a>
+          <button class="btn btn-garis" type="button" id="btn-ulang">Isi ulang formulir</button>
+        </div>
+      </section>
+
+      <!-- FORMULIR -->
+      <form id="form-daftar" class="form" novalidate>
+
+        <div id="peringatan" class="peringatan" role="alert">
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></svg>
+          <div><b>Formulir belum lengkap</b><span>Periksa kolom yang ditandai merah, lalu kirim kembali.</span></div>
+        </div>
+
+        <section id="datadiri" class="kartu blok">
+          <h2>1. Data Diri</h2>
+          <div class="baris-isi-form">
+            <div class="kolom">
+              <label for="nama">Nama lengkap *</label>
+              <input class="input" id="nama" type="text" placeholder="Sesuai KTP" autocomplete="name">
+              <div class="pesan-galat" id="err-nama"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></svg>Nama lengkap wajib diisi.</div>
+            </div>
+            <div class="kolom">
+              <label for="nik">NIK *</label>
+              <input class="input" id="nik" type="text" inputmode="numeric" maxlength="16" placeholder="16 digit">
+              <div class="pesan-galat" id="err-nik"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></svg>NIK harus 16 digit angka.</div>
+            </div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="tmp">Tempat lahir</label><input class="input" id="tmp" type="text" placeholder="Kota"></div>
+            <div class="kolom"><label for="tgl">Tanggal lahir</label><input class="input" id="tgl" type="date"></div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="wa">Nomor WhatsApp</label><input class="input" id="wa" type="tel" placeholder="08xx"></div>
+            <div class="kolom"><label for="em">Email</label><input class="input" id="em" type="email" placeholder="nama@email.com"></div>
+          </div>
+        </section>
+
+        <section id="akademik" class="kartu blok">
+          <h2>2. Data Akademik</h2>
+          <div class="baris-isi-form">
+            <div class="kolom">
+              <label for="kat">Kategori beasiswa *</label>
+              <select class="input" id="kat">
+                <option value="">Pilih kategori</option>
+                <option value="prestasi">Stimulan Prestasi</option>
+                <option value="tm">Stimulan Tidak Mampu</option>
+              </select>
+              <div class="pesan-galat" id="err-kat"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></svg>Pilih kategori beasiswa.</div>
+            </div>
+            <div class="kolom">
+              <label for="jen">Jenjang</label>
+              <select class="input" id="jen"><option>Pilih jenjang</option><option>D3</option><option>D4 / S1</option><option>S2</option></select>
+            </div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom">
+              <span class="cap" id="dae">Asal daerah kuliah</span>
+              <div class="pilihan" role="radiogroup" aria-labelledby="dae">
+                <label><input type="radio" name="dae"> Dalam daerah</label>
+                <label><input type="radio" name="dae"> Luar daerah</label>
+              </div>
+            </div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="pt">Perguruan tinggi</label><input class="input" id="pt" type="text" placeholder="Nama kampus"></div>
+            <div class="kolom"><label for="prodi">Program studi</label><input class="input" id="prodi" type="text" placeholder="Nama program studi"></div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="ipk">IPK terakhir</label><input class="input" id="ipk" type="text" placeholder="Contoh: 3,50"></div>
+            <div class="kolom"></div>
+          </div>
+        </section>
+
+        <section id="berkas" class="kartu blok">
+          <h2>3. Unggah Berkas</h2>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="f1">Surat keterangan aktif kuliah</label><input class="input" id="f1" type="file"></div>
+            <div class="kolom"><label for="f2">KHS terbaru</label><input class="input" id="f2" type="file"></div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="f3">Surat pernyataan bermaterai Rp10.000</label><input class="input" id="f3" type="file"></div>
+            <div class="kolom"><label for="f4">KTP</label><input class="input" id="f4" type="file"></div>
+          </div>
+          <div class="baris-isi-form">
+            <div class="kolom"><label for="f5">Kartu Keluarga</label><input class="input" id="f5" type="file"></div>
+            <div class="kolom"><label for="f6">Pas foto 4x6 berwarna</label><input class="input" id="f6" type="file"></div>
+          </div>
+        </section>
+
+        <section id="kirim" class="kartu blok kirim">
+          <h2>4. Kirim</h2>
+          <label class="setuju"><input type="checkbox" id="setuju"> Saya menyatakan data yang diisi benar dan dapat dipertanggungjawabkan.</label>
+          <div class="petunjuk" id="petunjuk">Centang pernyataan di atas untuk mengaktifkan tombol kirim.</div>
+          <div class="aksi-kanan">
+            <a class="btn btn-garis" href="beasiswa.html">Batal</a>
+            <button class="btn btn-hijau" type="submit" id="btn-kirim" disabled>Kirim Pendaftaran</button>
+          </div>
+        </section>
+
+      </form>
+    </main>
+
+    <aside class="samping">
+      <div class="kartu bantuan">
+        <h3>Butuh bantuan?</h3>
+        <p>Hubungi panitia beasiswa melalui WhatsApp atau lihat daftar persyaratan lengkap.</p>
+        <div style="font-size:14px"><b>0821-5414-6662</b><br><span style="color:var(--redup)">Beasiswa/Stimulan</span></div>
+        <a class="btn btn-garis" href="beasiswa.html#persyaratan">Lihat persyaratan</a>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <div class="wadah">
+      <h2>Kontak Bagian Kesra</h2>
+      <div class="kontak">
+        <div><b>ALAMAT</b><span>Jl. RM. Noto Sunardi No. 01, Tana Paser, Kabupaten Paser, Kalimantan Timur 76211</span></div>
+        <div><b>TELEPON</b><span>(0543) 21073</span><span>0821-5414-6662 (Beasiswa/Stimulan)</span></div>
+        <div><b>EMAIL</b><span>kesrapaser@kesra.paserkab.go.id</span></div>
+      </div>
+      <div class="hak">Bagian Kesra Setda Kab. Paser. Prototipe desain untuk keperluan tugas.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
